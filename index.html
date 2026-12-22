@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Xin chào, mình là Trần Hữu Minh Châu</h1>
+      <p class="hero-desc">Trang web cá nhân giới thiệu bản thân</p>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav">
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#ky-nang">Danh sách</a></li>
+          <li><a href="#lich-trinh">Bảng</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="gioi-thieu" class="card profile">
+      <img
+        src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' rx='80' fill='%23dbeafe'/%3E%3Ccircle cx='80' cy='60' r='28' fill='%232563eb'/%3E%3Cpath d='M32 138c6-26 27-40 48-40s42 14 48 40' fill='%232563eb'/%3E%3C/svg%3E"
+        alt="Ảnh đại diện minh họa cá nhân"
+        class="avatar"
+      >
+      <div class="profile-text">
+        <h2>Giới thiệu bản thân</h2>
+        <p>
+          Mình là Châu. Mình là sinh viên đang theo học các môn nền tảng về Công nghệ thông tin. Mình quan tâm đến lập trình web,
+          cách tổ chức dữ liệu và quy trình đưa sản phẩm lên môi trường trực tuyến.
+        </p>
+        <p>
+          Xem thêm tài liệu tham khảo tại
+          <a href="https://github.com/chau-chan" target="_blank" rel="noopener noreferrer">GitHub Pages Docs</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="ky-nang" class="card">
+      <h2>Điểm nổi bật &amp; Sở thích</h2>
+      <ul class="bullet-list">
+        <li>Xây dựng giao diện tĩnh chuẩn HTML5, CSS và tương thích màn hình điện thoại</li>
+        <li>Quản lý mã nguồn bằng Git và xuất bản trang qua HTTPS</li>
+        <li>Đọc tài liệu kỹ thuật, tự thực hành và ghi chú lại kinh nghiệm</li>
+      </ul>
+    </section>
+
+    <section id="lich-trinh" class="card">
+      <h2>Tổng hợp kỹ năng &amp; Mục tiêu</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Hạng mục</th>
+              <th>Mô tả ngắn</th>
+              <th>Mức độ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>HTML5</td>
+              <td>Cấu trúc ngữ nghĩa, biểu mẫu, bảng, thuộc tính alt</td>
+              <td>Cơ bản</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>CSS3</td>
+              <td>Flexbox, Grid/responsive, màu sắc và khoảng cách</td>
+              <td>Cơ bản</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>GitHub Pages</td>
+              <td>Lưu trữ mã nguồn và xuất bản web qua HTTPS</td>
+              <td>Đang áp dụng</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="lien-he" class="card">
+      <h2>Biểu mẫu liên hệ</h2>
+      <form class="contact-form" action="#" method="get">
+        <div class="field">
+          <label for="ho-ten">Họ và tên</label>
+          <input id="ho-ten" name="ho-ten" type="text" placeholder="Nhập họ tên" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+        </div>
+        <div class="field">
+          <label for="loi-nhan">Nội dung</label>
+          <textarea id="loi-nhan" name="loi-nhan" rows="4" placeholder="Nhập nội dung cần trao đổi" required></textarea>
+        </div>
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
